@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "playwright": {
+      "type": "stdio",
+      "command": "C:\\Users\\jithi\\.bun\\bin\\bunx.exe",
+      "args": ["@playwright/mcp@latest", "--browser", "chromium", "--isolated"]
+    }
+  }
+}
